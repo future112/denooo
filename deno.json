@@ -1,3 +1,11 @@
 {
-  "unstable": ["cron"]
+  "unstable": ["cron"],
+  "nodeModulesDir": "auto",
+  "tasks": {
+    "start": "deno run --allow-net --allow-env --allow-read --allow-write --allow-run index.js"
+  },
+  "compilerOptions": {
+    "allowJs": true,
+    "lib": ["deno.window"]
+  }
 }
