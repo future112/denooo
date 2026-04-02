@@ -1,0 +1,21 @@
+{
+  "name": "argo-xray-nezha-deploy",
+  "version": "1.0.0",
+  "description": "Argo + Xray + Nezha 一鍵腳本（Deno Deploy 相容版）",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "deno run --allow-net --allow-env --allow-read --allow-write --allow-run index.js",
+    "dev": "deno run --allow-net --allow-env --allow-read --allow-write --allow-run --watch index.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "axios": "^1.7.2"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": ["deno-deploy", "argo", "xray", "vless", "vmess", "trojan", "nezha"],
+  "author": "",
+  "license": "MIT"
+}
